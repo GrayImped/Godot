@@ -1,0 +1,59 @@
+{
+	"version": "1.0.0",
+	"factions": [
+		{
+			"id": "settlers",
+			"name": "Settlers Alliance",
+			"description": "A peaceful faction focused on building and trade.",
+			"default_relationship": 0,
+			"territory_color": "#4A90E2",
+			"starting_wealth": 5000,
+			"tech_level": 2,
+			"primary_settlement": "new_haven",
+			"trade_goods": ["wood", "stone", "food", "basic_tools"],
+			"preferred_biomes": ["forest", "plains"],
+			"military_strength": 0.4,
+			"territory_size": 3
+		},
+		{
+			"id": "bandits",
+			"name": "Desert Bandits",
+			"description": "Ruthless raiders who prey on the weak.",
+			"default_relationship": -50,
+			"territory_color": "#D0021B",
+			"starting_wealth": 1000,
+			"tech_level": 1,
+			"primary_settlement": "raider_camp",
+			"trade_goods": ["stolen_goods", "weapons"],
+			"preferred_biomes": ["desert", "wasteland"],
+			"military_strength": 0.6,
+			"territory_size": 2
+		},
+		{
+			"id": "traders",
+			"name": "Merchant Guild",
+			"description": "Wealthy merchants who control trade routes.",
+			"default_relationship": 20,
+			"territory_color": "#F5A623",
+			"starting_wealth": 10000,
+			"tech_level": 3,
+			"primary_settlement": "trade_hub",
+			"trade_goods": ["luxury_goods", "tools", "weapons", "armor"],
+			"preferred_biomes": ["plains", "desert"],
+			"military_strength": 0.3,
+			"territory_size": 2
+		},
+		{
+			"id": "neutral",
+			"name": "Neutral",
+			"description": "Neutral parties with no faction allegiance.",
+			"default_relationship": 0,
+			"territory_color": "#7ED321",
+			"starting_wealth": 0,
+			"tech_level": 1,
+			"trade_goods": [],
+			"military_strength": 0.0,
+			"territory_size": 0
+		}
+	]
+}

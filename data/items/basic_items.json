@@ -1,0 +1,181 @@
+{
+	"version": "1.0.0",
+	"items": [
+		{
+			"id": "wood_log",
+			"name": "Wood Log",
+			"type": "raw_material",
+			"category": "materials",
+			"weight": 2.5,
+			"value": 5,
+			"durability": 100,
+			"quality": 50,
+			"description": "A sturdy log suitable for construction and crafting."
+		},
+		{
+			"id": "stone_chunk",
+			"name": "Stone Chunk",
+			"type": "raw_material",
+			"category": "materials",
+			"weight": 5.0,
+			"value": 3,
+			"durability": 100,
+			"quality": 50,
+			"description": "A piece of raw stone, useful for building and tool creation."
+		},
+		{
+			"id": "iron_ore",
+			"name": "Iron Ore",
+			"type": "raw_material",
+			"category": "materials",
+			"weight": 4.0,
+			"value": 15,
+			"durability": 100,
+			"quality": 40,
+			"description": "Unrefined iron ore, ready for smelting."
+		},
+		{
+			"id": "copper_ore",
+			"name": "Copper Ore",
+			"type": "raw_material",
+			"category": "materials",
+			"weight": 4.5,
+			"value": 10,
+			"durability": 100,
+			"quality": 45,
+			"description": "Copper ore for creating electrical components and tools."
+		},
+		{
+			"id": "iron_ingot",
+			"name": "Iron Ingot",
+			"type": "processed_material",
+			"category": "materials",
+			"weight": 2.0,
+			"value": 50,
+			"durability": 100,
+			"quality": 60,
+			"description": "Refined iron ingot, essential for advanced crafting."
+		},
+		{
+			"id": "copper_ingot",
+			"name": "Copper Ingot",
+			"type": "processed_material",
+			"category": "materials",
+			"weight": 2.2,
+			"value": 35,
+			"durability": 100,
+			"quality": 65,
+			"description": "Pure copper ingot, used in electrical applications."
+		},
+		{
+			"id": "wooden_plank",
+			"name": "Wooden Plank",
+			"type": "processed_material",
+			"category": "materials",
+			"weight": 1.0,
+			"value": 12,
+			"durability": 80,
+			"quality": 55,
+			"description": "Processed wooden plank for construction and crafting."
+		},
+		{
+			"id": "stone_brick",
+			"name": "Stone Brick",
+			"type": "processed_material",
+			"category": "materials",
+			"weight": 3.0,
+			"value": 8,
+			"durability": 100,
+			"quality": 70,
+			"description": "Cut stone brick for sturdy construction."
+		},
+		{
+			"id": "basic_tool",
+			"name": "Basic Tool",
+			"type": "tool",
+			"category": "tools",
+			"weight": 1.5,
+			"value": 75,
+			"durability": 100,
+			"quality": 50,
+			"description": "A basic multi-purpose tool for gathering and crafting."
+		},
+		{
+			"id": "iron_pickaxe",
+			"name": "Iron Pickaxe",
+			"type": "tool",
+			"category": "mining_tools",
+			"weight": 3.5,
+			"value": 250,
+			"durability": 150,
+			"quality": 75,
+			"description": "Durable pickaxe for mining ore and stone."
+		},
+		{
+			"id": "iron_axe",
+			"name": "Iron Axe",
+			"type": "tool",
+			"category": "gathering_tools",
+			"weight": 2.8,
+			"value": 200,
+			"durability": 120,
+			"quality": 70,
+			"description": "Sharp axe for cutting wood efficiently."
+		},
+		{
+			"id": "bread",
+			"name": "Bread",
+			"type": "consumable",
+			"category": "food",
+			"weight": 0.3,
+			"value": 25,
+			"durability": 50,
+			"quality": 60,
+			"description": "Freshly baked bread, restores health when consumed."
+		},
+		{
+			"id": "water",
+			"name": "Water",
+			"type": "consumable",
+			"category": "drink",
+			"weight": 1.0,
+			"value": 10,
+			"durability": 100,
+			"quality": 80,
+			"description": "Clean drinking water, essential for survival."
+		},
+		{
+			"id": "bandage",
+			"name": "Bandage",
+			"type": "consumable",
+			"category": "medical",
+			"weight": 0.1,
+			"value": 40,
+			"durability": 100,
+			"quality": 65,
+			"description": "Medical bandage for treating wounds and stopping bleeding."
+		},
+		{
+			"id": "iron_sword",
+			"name": "Iron Sword",
+			"type": "weapon",
+			"category": "melee_weapons",
+			"weight": 4.0,
+			"value": 500,
+			"durability": 200,
+			"quality": 80,
+			"description": "A well-crafted iron sword for combat."
+		},
+		{
+			"id": "leather_armor",
+			"name": "Leather Armor",
+			"type": "armor",
+			"category": "light_armor",
+			"weight": 6,
+			"value": 300,
+			"durability": 150,
+			"quality": 60,
+			"description": "Light leather armor providing basic protection."
+		}
+	]
+}
