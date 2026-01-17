@@ -1,0 +1,62 @@
+[gd_scene load_steps=2 format=3 uid="uid://e1f2g3h4i5j6k"]
+
+[ext_resource type="Script" path="res://scripts/ui/editor.gd" id="1_editor"]
+
+[node name="Editor" type="CanvasLayer"]
+script = ExtResource("1_editor")
+
+[node name="UIContainer" type="VBoxContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MenuBar" type="HBoxContainer" parent="./UIContainer"]
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="FileMenu" type="MenuButton" parent="./UIContainer/MenuBar"]
+layout_mode = 2
+text = "File"
+
+[node name="EditMenu" type="MenuButton" parent="./UIContainer/MenuBar"]
+layout_mode = 2
+text = "Edit"
+
+[node name="ToolsMenu" type="MenuButton" parent="./UIContainer/MenuBar"]
+layout_mode = 2
+text = "Tools"
+
+[node name="EditorPanel" type="HBoxContainer" parent="./UIContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="TreePanel" type="PanelContainer" parent="./UIContainer/EditorPanel"]
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="Tree" type="Tree" parent="./UIContainer/EditorPanel/TreePanel"]
+custom_minimum_size = Vector2(200, 400)
+layout_mode = 2
+
+[node name="Viewport" type="SubViewportContainer" parent="./UIContainer/EditorPanel"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="InspectorPanel" type="PanelContainer" parent="./UIContainer/EditorPanel"]
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="Inspector" type="VBoxContainer" parent="./UIContainer/EditorPanel/InspectorPanel"]
+custom_minimum_size = Vector2(250, 400)
+layout_mode = 2
+
+[node name="StatusBar" type="HBoxContainer" parent="./UIContainer"]
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="StatusLabel" type="Label" parent="./UIContainer/StatusBar"]
+layout_mode = 2
+text = "Editor Ready"

@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://c4q7x5j6k8y2a"]
+
+[ext_resource type="Script" path="res://scripts/entities/entity_base.gd" id="1_player"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_player"]
+
+[node name="Player" type="CharacterBody3D" groups=["player", "entities", "lod_entities", "savable_entities"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+script = ExtResource("1_player")
+entity_id = "player"
+entity_name = "Player"
+faction_id = "neutral"
+max_health = 100
+current_health = 100
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("CapsuleMesh_player")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)

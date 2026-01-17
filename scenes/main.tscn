@@ -16,6 +16,8 @@ fog_density = 0.05
 [sub_resource type="World3D" id="World3D_4f5g6"]
 environment = SubResource("Environment_8j9k2")
 
+[ext_resource type="Script" path="res://scripts/world/world_generator.gd" id="6_7h8i9"]
+
 [node name="Main" type="Node3D" groups=["world"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 world_3d = SubResource("World3D_4f5g6")

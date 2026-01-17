@@ -1,0 +1,25 @@
+[gd_scene load_steps=2 format=3 uid="uid://u7i8j9k0l1m2n"]
+
+[node name="GameUI" type="CanvasLayer"]
+
+[node name="MainContainer" type="VBoxContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TopBar" type="HBoxContainer" parent="."]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 30.0
+grow_horizontal = 2
+
+[node name="GameInfo" type="Label" parent="."]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -200.0
+offset_bottom = 30.0
+grow_horizontal = 0
+text = "The Imped Scy"
