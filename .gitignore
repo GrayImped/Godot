@@ -1,0 +1,12 @@
+# Godot-specific ignores
+.godot/
+*.import
+export_preset.cfg
+import/
+*.pck
+*.exe
+*.zip
+
+# OS-specific
+.DS_Store
+Thumbs.db
