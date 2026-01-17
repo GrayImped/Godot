@@ -1,0 +1,25 @@
+config_version=5
+
+[application]
+
+config/name="Medieval Dominion"
+run/main_scene="res://src/Main.tscn"
+config/features=PackedStringArray("4.0", "Forward Plus")
+
+[autoload]
+
+GameManager="*res://src/Autoloads/GameManager.gd"
+WorldGenerator="*res://src/Autoloads/WorldGenerator.gd"
+EconomyManager="*res://src/Autoloads/EconomyManager.gd"
+FactionManager="*res://src/Autoloads/FactionManager.gd"
+EventManager="*res://src/Autoloads/EventManager.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+renderer/rendering_method="mobile"
